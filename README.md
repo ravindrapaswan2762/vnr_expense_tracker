@@ -11,6 +11,13 @@ An offline-first Flutter application for tracking tasks with associated expenses
 
 ---
 
+## 📱 Download APK
+
+> 📥 **Direct APK Download**: [Download Release APK (Google Drive)](https://drive.google.com/file/d/10AmVhx7Ug_k0xKqZCE3fuHQeCjVWz1Vc/view?usp=sharing)  
+> *Pre-built release APK (`app-release.apk`) ready to install on any Android device.*
+
+---
+
 ## ✨ Features
 
 | Feature | Detail |
