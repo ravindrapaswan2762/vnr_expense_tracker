@@ -6,11 +6,10 @@ An offline-first Flutter application for tracking tasks with associated expenses
 
 ## 🎥 Demo Recording
 
-> **Attach your demo recording below** (demonstrating end-to-end user flow: offline task creation with "Pending Sync" badge and automatic background sync once connectivity is restored).
+[![Watch Demo on YouTube](https://img.youtube.com/vi/bLec7d6mP0c/0.jpg)](https://youtube.com/shorts/bLec7d6mP0c)
 
-<!-- Place your recording GIF/MP4 or link here -->
-![App Demo](assets/demo.gif)
-*(Replace `assets/demo.gif` with your actual recording file or video link before final repository submission)*
+> 🔗 **Video Link**: [Watch End-to-End Demo on YouTube Shorts](https://youtube.com/shorts/bLec7d6mP0c)  
+> *Demonstrates end-to-end user flow: offline task creation with "Pending Sync" badge indicator, spending calculations, and automatic background sync once connectivity is restored.*
 
 ---
 
